@@ -1,0 +1,7249 @@
+{
+  "_meta": {
+    "source": "synth_hot_keywords",
+    "fetched_at": "2026-11-30T22:19:22+00:00"
+  },
+  "sources_used": [
+    "youtube_trending",
+    "pytrends_sector",
+    "naver_datalab"
+  ],
+  "weights": {
+    "naver_search_ad": 1.0,
+    "youtube_trending": 0.8,
+    "tiktok_creative": 0.7,
+    "pytrends_sector": 0.5,
+    "naver_datalab": 0.5
+  },
+  "total_keywords": 722,
+  "keywords": [
+    {
+      "keyword": "어벤져스",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 16768106.0
+      },
+      "trend_score": 100.0
+    },
+    {
+      "keyword": "예고편",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 15658262.0
+      },
+      "trend_score": 93.38
+    },
+    {
+      "keyword": "ChatGPT",
+      "sources": [
+        "pytrends_sector",
+        "naver_datalab"
+      ],
+      "raw": {
+        "pytrends_sector": 0.5266272189349113,
+        "naver_datalab": 98.518884
+      },
+      "trend_score": 71.88
+    },
+    {
+      "keyword": "모두 를 위한 딥 러닝",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 423500.0
+      },
+      "trend_score": 62.5
+    },
+    {
+      "keyword": "둠스데이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 9493897.0
+      },
+      "trend_score": 56.58
+    },
+    {
+      "keyword": "마블",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 8384053.0
+      },
+      "trend_score": 49.96
+    },
+    {
+      "keyword": "marvel",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "marvelkorea",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "마블 영화",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "마블 예고편",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "trailer",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "마블 ost",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "마블 히어로",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "마블 명장면",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "마블 만화",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "마블총정리",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "아이언맨",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "캡틴아메리카",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "엔드게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "닥터스트레인지",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "앤트맨",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "블랙위도우",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "marvel studio",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 7274209.0
+      },
+      "trend_score": 43.33
+    },
+    {
+      "keyword": "Lowkey",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1969212.0
+      },
+      "trend_score": 11.67
+    },
+    {
+      "keyword": "PLAVE",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1827083.0
+      },
+      "trend_score": 10.82
+    },
+    {
+      "keyword": "RIIZE",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1827083.0
+      },
+      "trend_score": 10.82
+    },
+    {
+      "keyword": "t1",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1777763.0
+      },
+      "trend_score": 10.53
+    },
+    {
+      "keyword": "faker",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1777763.0
+      },
+      "trend_score": 10.53
+    },
+    {
+      "keyword": "lck",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1777763.0
+      },
+      "trend_score": 10.53
+    },
+    {
+      "keyword": "스트리머",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1443962.0
+      },
+      "trend_score": 8.54
+    },
+    {
+      "keyword": "우스가",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "티원",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "페이커",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "이상혁",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "도란",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "오너",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "케리아",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "doran",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "oner",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "gumayusi",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "guma",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "keria",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "도오페구케",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "현준페구케",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "꼬마",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "kkoma",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "tom",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "마타",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "mata",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "젠지",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 gen",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 한화",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 hle",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 kt",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 dk",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 bfx",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 dnf",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 ns",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 bro",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 drx",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "lck cup",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "msi",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "ewc",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "worlds",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "월즈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "롤드컵",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 월즈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 롤드컵",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "티스코드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 보이스",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 voice comms",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1scord",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "티원 다큐",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 다큐",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "트로피룸",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "trophy room",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "티원 월즈 다큐",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 결승",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 플레이오프",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "finals",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "playoff",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "티젠전",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "티한전",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "통신사더비",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "티원 홈그라운드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "T1 Homeground",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 멤버십",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "온세상이티원",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "온세티",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 everywhere",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "페이즈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "김수환",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "수환",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "peyz",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "도오페페케",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "t1 peyz",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "제우스",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "ZEUS",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "zeus",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1429481.0
+      },
+      "trend_score": 8.45
+    },
+    {
+      "keyword": "치지직",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1330288.0
+      },
+      "trend_score": 7.86
+    },
+    {
+      "keyword": "탬탬버린",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1302182.0
+      },
+      "trend_score": 7.69
+    },
+    {
+      "keyword": "멸망전",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1116783.0
+      },
+      "trend_score": 6.58
+    },
+    {
+      "keyword": "공포게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1111865.0
+      },
+      "trend_score": 6.55
+    },
+    {
+      "keyword": "깠습니다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "마블이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "총정리",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "무비띵크",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "마블영화",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "마블유튜브",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "마블유튜버",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "MCU",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 시크릿워즈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "스파이더맨",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 완다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "비전퀘스트 완다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "완다 복귀",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "닥터둠 완다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "완다 닥터둠",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 쿠키",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 마녀",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 엑스맨",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 예고편",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 메인 예고편",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 파이널 예고편",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 메인 예고편 분석",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "둠스데이 메인 예고편",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "둠스데이 예고편",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "둠스데이 스티브",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "둠스데이 스파이더맨",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 매그니토",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "매그니토 엑스맨",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "엑스맨 매그니토",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 TV스팟",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 클립",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 튀르키예",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "어벤져스 둠스데이 무덤",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "둠 무덤",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "둠 아들",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "말라카이 본 둠",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "발레리아 본 둠",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "둠 가족",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "닥터둠 가족",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1109844.0
+      },
+      "trend_score": 6.54
+    },
+    {
+      "keyword": "AI",
+      "sources": [
+        "pytrends_sector",
+        "naver_datalab"
+      ],
+      "raw": {
+        "pytrends_sector": 67.89349112426035,
+        "naver_datalab": 8.756632
+      },
+      "trend_score": 6.31
+    },
+    {
+      "keyword": "트위치",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 1041132.0
+      },
+      "trend_score": 6.13
+    },
+    {
+      "keyword": "게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 966903.0
+      },
+      "trend_score": 5.69
+    },
+    {
+      "keyword": "스팀게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 927458.0
+      },
+      "trend_score": 5.45
+    },
+    {
+      "keyword": "지누",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 927458.0
+      },
+      "trend_score": 5.45
+    },
+    {
+      "keyword": "MV",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 890421.0
+      },
+      "trend_score": 5.23
+    },
+    {
+      "keyword": "뮤직비디오",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 890421.0
+      },
+      "trend_score": 5.23
+    },
+    {
+      "keyword": "Music Video",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 890421.0
+      },
+      "trend_score": 5.23
+    },
+    {
+      "keyword": "라이즈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "SHOTARO",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "EUNSEOK",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "SUNGCHAN",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "WONBIN",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "SOHEE",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "ANTON",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "쇼타로",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "은석",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "성찬",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "원빈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "소희",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "앤톤",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "플레이브",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "예준",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "YEJUN",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "노아",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "NOAH",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "밤비",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "BAMBY",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "은호",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "EUNHO",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "하민",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "HAMIN",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "싱글",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "Single",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "로우키",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 842477.0
+      },
+      "trend_score": 4.95
+    },
+    {
+      "keyword": "러닝크루",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 724205.0
+      },
+      "trend_score": 4.24
+    },
+    {
+      "keyword": "#리그오브레전드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 724205.0
+      },
+      "trend_score": 4.24
+    },
+    {
+      "keyword": "#롤",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 724205.0
+      },
+      "trend_score": 4.24
+    },
+    {
+      "keyword": "#괴물쥐",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 724205.0
+      },
+      "trend_score": 4.24
+    },
+    {
+      "keyword": "#원딜",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 724205.0
+      },
+      "trend_score": 4.24
+    },
+    {
+      "keyword": "#장지환",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 724205.0
+      },
+      "trend_score": 4.24
+    },
+    {
+      "keyword": "전략적팀전투",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 724205.0
+      },
+      "trend_score": 4.24
+    },
+    {
+      "keyword": "tft",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 724205.0
+      },
+      "trend_score": 4.24
+    },
+    {
+      "keyword": "프레이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 696458.0
+      },
+      "trend_score": 4.07
+    },
+    {
+      "keyword": "종합게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 695420.0
+      },
+      "trend_score": 4.07
+    },
+    {
+      "keyword": "Sweet",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 682698.0
+      },
+      "trend_score": 3.99
+    },
+    {
+      "keyword": "Dreams",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 682698.0
+      },
+      "trend_score": 3.99
+    },
+    {
+      "keyword": "투모로우바이투게더",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 682698.0
+      },
+      "trend_score": 3.99
+    },
+    {
+      "keyword": "메이플스토리",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 666492.0
+      },
+      "trend_score": 3.9
+    },
+    {
+      "keyword": "보조무기",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 666492.0
+      },
+      "trend_score": 3.9
+    },
+    {
+      "keyword": "팡이요",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 666492.0
+      },
+      "trend_score": 3.9
+    },
+    {
+      "keyword": "LOL",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 654979.0
+      },
+      "trend_score": 3.83
+    },
+    {
+      "keyword": "You",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 653704.0
+      },
+      "trend_score": 3.82
+    },
+    {
+      "keyword": "그러는데",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "도원님이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "모르셔서",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "테트리스는",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "탬탬",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "김점례",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "라디오",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "네이버",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "테트리오",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "TETR.IO",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "테트리스",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "이도원",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "악녀",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 651091.0
+      },
+      "trend_score": 3.8
+    },
+    {
+      "keyword": "작전의",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "만났던",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "마지막",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "경성역에서",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "5인이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "최종화",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "오른다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "100DaysofDeception",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "100일의거짓말",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "20주년특별기획",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "tvN",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "김유정",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "김현주",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "드라마",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "박진영",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "스트리밍은TVING",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "이무생",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "즐거움엔20tvN",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "진선규",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "티빙에서스트리밍",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 646425.0
+      },
+      "trend_score": 3.78
+    },
+    {
+      "keyword": "메이플",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 640049.0
+      },
+      "trend_score": 3.74
+    },
+    {
+      "keyword": "드디어",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 618142.0
+      },
+      "trend_score": 3.61
+    },
+    {
+      "keyword": "저라뎃",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 593337.0
+      },
+      "trend_score": 3.46
+    },
+    {
+      "keyword": "Official",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 592602.0
+      },
+      "trend_score": 3.45
+    },
+    {
+      "keyword": "TXT",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 592602.0
+      },
+      "trend_score": 3.45
+    },
+    {
+      "keyword": "HYBE",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 592602.0
+      },
+      "trend_score": 3.45
+    },
+    {
+      "keyword": "HYBE LABELS",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 592602.0
+      },
+      "trend_score": 3.45
+    },
+    {
+      "keyword": "하이브",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 592602.0
+      },
+      "trend_score": 3.45
+    },
+    {
+      "keyword": "하이브레이블즈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 592602.0
+      },
+      "trend_score": 3.45
+    },
+    {
+      "keyword": "챌린저",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 579818.0
+      },
+      "trend_score": 3.38
+    },
+    {
+      "keyword": "김민교",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 550012.0
+      },
+      "trend_score": 3.2
+    },
+    {
+      "keyword": "chatgpt 怎么 注册",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 20800.0
+      },
+      "trend_score": 3.07
+    },
+    {
+      "keyword": "시작된",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "저패겠다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "1경기",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "너구리",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "천상계",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "정글러",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "Justlikethat",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "정글",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "동선",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "강의",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "교육방송",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "롤토체스",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 466144.0
+      },
+      "trend_score": 2.7
+    },
+    {
+      "keyword": "트페",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 461956.0
+      },
+      "trend_score": 2.67
+    },
+    {
+      "keyword": "오리아나",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 461956.0
+      },
+      "trend_score": 2.67
+    },
+    {
+      "keyword": "피닉스박",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 461956.0
+      },
+      "trend_score": 2.67
+    },
+    {
+      "keyword": "프로젝트문",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 460008.0
+      },
+      "trend_score": 2.66
+    },
+    {
+      "keyword": "김지훈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 460008.0
+      },
+      "trend_score": 2.66
+    },
+    {
+      "keyword": "림버스컴퍼니",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 460008.0
+      },
+      "trend_score": 2.66
+    },
+    {
+      "keyword": "대하여",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 460008.0
+      },
+      "trend_score": 2.66
+    },
+    {
+      "keyword": "도상구축에",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 460008.0
+      },
+      "trend_score": 2.66
+    },
+    {
+      "keyword": "다르다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 422819.0
+      },
+      "trend_score": 2.44
+    },
+    {
+      "keyword": "민교",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 422819.0
+      },
+      "trend_score": 2.44
+    },
+    {
+      "keyword": "교튜브",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 422819.0
+      },
+      "trend_score": 2.44
+    },
+    {
+      "keyword": "튜브 김민교",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 422819.0
+      },
+      "trend_score": 2.44
+    },
+    {
+      "keyword": "우주에서",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 419053.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "꿀잼보장",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 419053.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "괴생명체를",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 419053.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "말왕",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 419053.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "리썰컴퍼니",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 419053.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "말왕 공겜",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 419053.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "씩씩맨",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 419053.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "말왕상사",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 419053.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "회전문으로",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 418792.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "통과시키는",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 418792.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "80억명",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 418792.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "정식발매",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 418792.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "전세계",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 418792.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "혜안",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 418792.0
+      },
+      "trend_score": 2.42
+    },
+    {
+      "keyword": "떨어트리면",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "케이크를",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "공룡",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "공룡TV",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "공룡 유튜브",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "공포게임 실황",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "스팀 공포게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "인디 공포게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "병맛 공포게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "케이크 공포게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "케이크 배달 게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "케이크 게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "케이크를 떨어트리면 죽습니다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "케이크를 떨어뜨리지 마",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "돈드랍더케이크",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "돈 드랍 더 케이크",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "Don't Drop The Cake",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "Dont Drop The Cake",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 416445.0
+      },
+      "trend_score": 2.4
+    },
+    {
+      "keyword": "리그오브레전드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 414955.0
+      },
+      "trend_score": 2.39
+    },
+    {
+      "keyword": "Ver",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 411488.0
+      },
+      "trend_score": 2.37
+    },
+    {
+      "keyword": "포켓몬",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "키워봤어요",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "하트골드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "만타인",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "모든타입",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "비행타입",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "윤가놈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "윤진석",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "근가놈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "포켓로그",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "포켓몬스터",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "귀뚤톡크",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "200층",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "무한다이노",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "포켓로그공략",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 402830.0
+      },
+      "trend_score": 2.32
+    },
+    {
+      "keyword": "Happier",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "Than",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "Im Ga Young",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "임가영",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "Moon Si On(SSF SOUNDZ)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "Sung Jae",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "Bang Han Sol",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "Kim Jae Jin",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "Be Happier Than Me",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "나보다 더 잘 살아줘",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 398875.0
+      },
+      "trend_score": 2.3
+    },
+    {
+      "keyword": "Version",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 385847.0
+      },
+      "trend_score": 2.22
+    },
+    {
+      "keyword": "KISS",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 385847.0
+      },
+      "trend_score": 2.22
+    },
+    {
+      "keyword": "English",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 385847.0
+      },
+      "trend_score": 2.22
+    },
+    {
+      "keyword": "TELL",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 385847.0
+      },
+      "trend_score": 2.22
+    },
+    {
+      "keyword": "aespa",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 385847.0
+      },
+      "trend_score": 2.22
+    },
+    {
+      "keyword": "KISS N TELL",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 385847.0
+      },
+      "trend_score": 2.22
+    },
+    {
+      "keyword": "있어도",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 363407.0
+      },
+      "trend_score": 2.09
+    },
+    {
+      "keyword": "없어도",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 363407.0
+      },
+      "trend_score": 2.09
+    },
+    {
+      "keyword": "MEOMURU",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 363407.0
+      },
+      "trend_score": 2.09
+    },
+    {
+      "keyword": "머무르",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 363407.0
+      },
+      "trend_score": 2.09
+    },
+    {
+      "keyword": "있어도 그만 없어도 그만",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 363407.0
+      },
+      "trend_score": 2.09
+    },
+    {
+      "keyword": "Were",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 353651.0
+      },
+      "trend_score": 2.03
+    },
+    {
+      "keyword": "Right",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 353651.0
+      },
+      "trend_score": 2.03
+    },
+    {
+      "keyword": "Yeah",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 353651.0
+      },
+      "trend_score": 2.03
+    },
+    {
+      "keyword": "DOKO",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 353651.0
+      },
+      "trend_score": 2.03
+    },
+    {
+      "keyword": "DOKO (도코)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 353651.0
+      },
+      "trend_score": 2.03
+    },
+    {
+      "keyword": "Yeah, You Were Right",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 353651.0
+      },
+      "trend_score": 2.03
+    },
+    {
+      "keyword": "눈물까지도",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348675.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "이아영",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348675.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "그대 눈물까지도",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348675.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "Even Your Tears",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348675.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "도파",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "압도",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "dopa",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "apdo",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "dopa vs faker",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "쇼메이커",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "쵸비",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "더샤이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "파카",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "랄로",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "도랄팤",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "도파카",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "도파파카",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "도파랄로",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "파카랄로",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "skt t1",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "lpl",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "lec",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "caps",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "트페vs",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "오리아나vs",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "카사딘vs",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "제드vs",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "괴물쥐",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "방종우",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "이재석",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 348282.0
+      },
+      "trend_score": 2.0
+    },
+    {
+      "keyword": "Tell",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 337830.0
+      },
+      "trend_score": 1.93
+    },
+    {
+      "keyword": "Okay",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 337830.0
+      },
+      "trend_score": 1.93
+    },
+    {
+      "keyword": "Hajin",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 337830.0
+      },
+      "trend_score": 1.93
+    },
+    {
+      "keyword": "하진 (HAJIN)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 337830.0
+      },
+      "trend_score": 1.93
+    },
+    {
+      "keyword": "Tell Me It's Okay",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 337830.0
+      },
+      "trend_score": 1.93
+    },
+    {
+      "keyword": "Tell Me It′s Okay",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 337830.0
+      },
+      "trend_score": 1.93
+    },
+    {
+      "keyword": "전썸녀",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333523.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "결혼한",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333523.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "소개팅",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333523.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "김블루",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333523.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "꼬라박은",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "오늘은",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "메이플1",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "팡이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "BJ팡이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "BJ팡이요",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "maple",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "강화",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "스타포스",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "스타포스강화",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "히어로",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "로얄스타일",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "레드큐브",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "블랙큐브",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "레큐",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "블큐",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "maplestory",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "maple story",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "아프리카TV",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "육성",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "아델",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 333246.0
+      },
+      "trend_score": 1.91
+    },
+    {
+      "keyword": "만들기",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "크리스탈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "레고77",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "신지드 장인",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "리그 오브 레전드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "메랜",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "메이플랜드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "옛메",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "옛날메이플",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "대머리도적",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "대머리",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "옛날바람",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "클래식바람",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 306803.0
+      },
+      "trend_score": 1.75
+    },
+    {
+      "keyword": "서간벨",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 303996.0
+      },
+      "trend_score": 1.73
+    },
+    {
+      "keyword": "소과금",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 303996.0
+      },
+      "trend_score": 1.73
+    },
+    {
+      "keyword": "오아시스",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "사막에",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "만드는",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "치우고",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "302",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "손으로",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "533Kg",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "인디게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "인디",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "공포",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "스팀",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "호러게임",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "호러",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "코믹",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "병맛",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "아프리카tv",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "트위치TV",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "다음팟",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "카카오TV",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "김진우",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "인방",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 276367.0
+      },
+      "trend_score": 1.57
+    },
+    {
+      "keyword": "롤",
+      "sources": [
+        "youtube_trending",
+        "pytrends_sector"
+      ],
+      "raw": {
+        "youtube_trending": 227820.0,
+        "pytrends_sector": 63.30769230769231
+      },
+      "trend_score": 1.48
+    },
+    {
+      "keyword": "리니지M",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 251876.0
+      },
+      "trend_score": 1.42
+    },
+    {
+      "keyword": "123",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 244466.0
+      },
+      "trend_score": 1.38
+    },
+    {
+      "keyword": "Carol",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 244466.0
+      },
+      "trend_score": 1.38
+    },
+    {
+      "keyword": "BOYNEXTDOOR",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 244466.0
+      },
+      "trend_score": 1.38
+    },
+    {
+      "keyword": "123-78 (Carol Ver.)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 244466.0
+      },
+      "trend_score": 1.38
+    },
+    {
+      "keyword": "lol",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 240867.0
+      },
+      "trend_score": 1.36
+    },
+    {
+      "keyword": "세상밖으로",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227820.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "금단의",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227820.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "클리드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227820.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "What",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227466.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "Hear",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227466.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "Want",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227466.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "From",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227466.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "PATEKO",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227466.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "PATEKO (파테코)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227466.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "SEUNGHOO",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227466.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "SEUNGHOO (승후)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227466.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "What I Want To Hear From You",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 227466.0
+      },
+      "trend_score": 1.28
+    },
+    {
+      "keyword": "MOURNING",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 195426.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "GOOD",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 195426.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "Feat",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 195426.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "ASH ISLAND",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 195426.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "BE'O",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 195426.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "GOOD MOURNING",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 195426.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "GOOD MOURNING (Feat. BE'O)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 195426.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "쳐물리고",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 194464.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "100시간",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 194464.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "좀비한테",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 194464.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "한동숙",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 194464.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "칸튜브",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 194464.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "동수칸",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 194464.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "ㄷㅅㅋ",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 194464.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "동숙",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 194464.0
+      },
+      "trend_score": 1.08
+    },
+    {
+      "keyword": "이즈리얼",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 174088.0
+      },
+      "trend_score": 0.96
+    },
+    {
+      "keyword": "프쨩",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 174088.0
+      },
+      "trend_score": 0.96
+    },
+    {
+      "keyword": "프짱",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 174088.0
+      },
+      "trend_score": 0.96
+    },
+    {
+      "keyword": "Pray",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 174088.0
+      },
+      "trend_score": 0.96
+    },
+    {
+      "keyword": "pray",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 174088.0
+      },
+      "trend_score": 0.96
+    },
+    {
+      "keyword": "Longzhu",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 174088.0
+      },
+      "trend_score": 0.96
+    },
+    {
+      "keyword": "Kz PraY",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 174088.0
+      },
+      "trend_score": 0.96
+    },
+    {
+      "keyword": "King Zone Dragon X",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 174088.0
+      },
+      "trend_score": 0.96
+    },
+    {
+      "keyword": "Vertical",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 167022.0
+      },
+      "trend_score": 0.91
+    },
+    {
+      "keyword": "미라클",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 167022.0
+      },
+      "trend_score": 0.91
+    },
+    {
+      "keyword": "동상동몽",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 167022.0
+      },
+      "trend_score": 0.91
+    },
+    {
+      "keyword": "RAKL",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 167022.0
+      },
+      "trend_score": 0.91
+    },
+    {
+      "keyword": "love",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 155951.0
+      },
+      "trend_score": 0.85
+    },
+    {
+      "keyword": "you",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 155951.0
+      },
+      "trend_score": 0.85
+    },
+    {
+      "keyword": "more",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 155951.0
+      },
+      "trend_score": 0.85
+    },
+    {
+      "keyword": "The",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 155951.0
+      },
+      "trend_score": 0.85
+    },
+    {
+      "keyword": "SUNGTAE(POSTMEN)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 155951.0
+      },
+      "trend_score": 0.85
+    },
+    {
+      "keyword": "성태(포스트맨)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 155951.0
+      },
+      "trend_score": 0.85
+    },
+    {
+      "keyword": "AN YOUNGMIN",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 155951.0
+      },
+      "trend_score": 0.85
+    },
+    {
+      "keyword": "The more you love",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 155951.0
+      },
+      "trend_score": 0.85
+    },
+    {
+      "keyword": "사랑하면 할수록",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 155951.0
+      },
+      "trend_score": 0.85
+    },
+    {
+      "keyword": "역대급",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "맞췄습니다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "피파",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "축구",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "fc온라인",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "fc",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "엪온",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "뿌꾸",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "믹슈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "두치와뿌꾸",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "피온",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "피파4",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "피파온라인",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "무과금",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "뿌꾸 부캐",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "서민 스쿼드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "가성비 스쿼드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "스쿼드 추천",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "비주류 스쿼드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "뿌꾸 스쿼드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "숏창이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "에버튼 스쿼드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "라히프치히 스쿼드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 151998.0
+      },
+      "trend_score": 0.82
+    },
+    {
+      "keyword": "Head",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 135508.0
+      },
+      "trend_score": 0.73
+    },
+    {
+      "keyword": "TAEYEON",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 135508.0
+      },
+      "trend_score": 0.73
+    },
+    {
+      "keyword": "Unspecial - The 4th Album",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 135508.0
+      },
+      "trend_score": 0.73
+    },
+    {
+      "keyword": "In My Head",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 135508.0
+      },
+      "trend_score": 0.73
+    },
+    {
+      "keyword": "발 로란트 신고",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 4750.0
+      },
+      "trend_score": 0.7
+    },
+    {
+      "keyword": "털어서",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "갑니다",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "무자본",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "인생역전",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "리븐",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "리븐장인",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "꿀탱탱",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "전수찬",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "수찬",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "트할",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "탑강의",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "리븐강의",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "피오라강의",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "아트록스강의",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "탑라인관리",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "탑라인전",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "아프리카",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "이상호",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 127193.0
+      },
+      "trend_score": 0.68
+    },
+    {
+      "keyword": "인사이드M",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 125938.0
+      },
+      "trend_score": 0.67
+    },
+    {
+      "keyword": "TOGETHER",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 125938.0
+      },
+      "trend_score": 0.67
+    },
+    {
+      "keyword": "Taiwan",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 125938.0
+      },
+      "trend_score": 0.67
+    },
+    {
+      "keyword": "LIVE",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 125938.0
+      },
+      "trend_score": 0.67
+    },
+    {
+      "keyword": "LineageM",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 125938.0
+      },
+      "trend_score": 0.67
+    },
+    {
+      "keyword": "연쇄살인마가",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "GTA6에서",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "벌어지는",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "gta",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "gta6",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "gta5",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "트레버",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "이비온",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "스토리",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "슬라이",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "gta6트레일러",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 121348.0
+      },
+      "trend_score": 0.64
+    },
+    {
+      "keyword": "10화",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "POG",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "트리오",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "박종우",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "해적",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "ap",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "블러드문",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "다이아",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "머스터",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "파트너",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "innovation",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "미드",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "마스터",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 113674.0
+      },
+      "trend_score": 0.6
+    },
+    {
+      "keyword": "ai 노아",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 3250.0
+      },
+      "trend_score": 0.48
+    },
+    {
+      "keyword": "TOMORROW X TOGETHER",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 90096.0
+      },
+      "trend_score": 0.46
+    },
+    {
+      "keyword": "Sweet Dreams",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 90096.0
+      },
+      "trend_score": 0.46
+    },
+    {
+      "keyword": "2027",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 85355.0
+      },
+      "trend_score": 0.43
+    },
+    {
+      "keyword": "White",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 85355.0
+      },
+      "trend_score": 0.43
+    },
+    {
+      "keyword": "Snow",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 85355.0
+      },
+      "trend_score": 0.43
+    },
+    {
+      "keyword": "gitae",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 85355.0
+      },
+      "trend_score": 0.43
+    },
+    {
+      "keyword": "순순희 (기태)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 85355.0
+      },
+      "trend_score": 0.43
+    },
+    {
+      "keyword": "Baek Yeseul",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 85355.0
+      },
+      "trend_score": 0.43
+    },
+    {
+      "keyword": "백예슬",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 85355.0
+      },
+      "trend_score": 0.43
+    },
+    {
+      "keyword": "White Snow (2027)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 85355.0
+      },
+      "trend_score": 0.43
+    },
+    {
+      "keyword": "Tukutz",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 80563.0
+      },
+      "trend_score": 0.4
+    },
+    {
+      "keyword": "DJ TUKUTZ",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 80563.0
+      },
+      "trend_score": 0.4
+    },
+    {
+      "keyword": "John Park",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 80563.0
+      },
+      "trend_score": 0.4
+    },
+    {
+      "keyword": "존박",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 80563.0
+      },
+      "trend_score": 0.4
+    },
+    {
+      "keyword": "To. Tukutz",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 80563.0
+      },
+      "trend_score": 0.4
+    },
+    {
+      "keyword": "Aurora",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 72904.0
+      },
+      "trend_score": 0.35
+    },
+    {
+      "keyword": "신청곡",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 55991.0
+      },
+      "trend_score": 0.25
+    },
+    {
+      "keyword": "Cover",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 55991.0
+      },
+      "trend_score": 0.25
+    },
+    {
+      "keyword": "조용필",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 55991.0
+      },
+      "trend_score": 0.25
+    },
+    {
+      "keyword": "HWARAN",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 55991.0
+      },
+      "trend_score": 0.25
+    },
+    {
+      "keyword": "SOUND",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 55991.0
+      },
+      "trend_score": 0.25
+    },
+    {
+      "keyword": "잊혀진",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 55991.0
+      },
+      "trend_score": 0.25
+    },
+    {
+      "keyword": "구독자",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 55991.0
+      },
+      "trend_score": 0.25
+    },
+    {
+      "keyword": "ROCK",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 55991.0
+      },
+      "trend_score": 0.25
+    },
+    {
+      "keyword": "DANCE",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 55991.0
+      },
+      "trend_score": 0.25
+    },
+    {
+      "keyword": "케이팝 슈퍼 스타",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 1450.0
+      },
+      "trend_score": 0.21
+    },
+    {
+      "keyword": "FILM",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "100",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "거짓말",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "Lee",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "Deception",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "OST",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "이소라",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "100일의",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "Days",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "Part",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "SPECIAL",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "K-CULTURE",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "korean Music",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "K-Pop",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "뮤비",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "STONE MUSIC",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "100일의 거짓말 (100 Days of Deception)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "이소라 (Lee So Ra)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "널 (You)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 47944.0
+      },
+      "trend_score": 0.2
+    },
+    {
+      "keyword": "뉴 진스 청룡 영화제",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 1250.0
+      },
+      "trend_score": 0.18
+    },
+    {
+      "keyword": "학살 롤",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 950.0
+      },
+      "trend_score": 0.14
+    },
+    {
+      "keyword": "Monday Kiz",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "먼데이 키즈",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "Kwak Beom",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "곽범",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "Lee Do Hyung(AUG)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "Pyeon Jun Won(AUG)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "Lee Jae Eun(AUG)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "Park Won",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "Jeong Dong Hwan",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "Monday Kiz's Footprints Vol.4 With Kwak Beom",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "먼키의 발자국 Vol.4 With 곽범",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "오로라",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 36452.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "OFFICIAL HIGE DANDISM",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 34886.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "Official髭男dism",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 34886.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "オフィシャルヒゲダンディズム",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 34886.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "エバーグリーン",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 34886.0
+      },
+      "trend_score": 0.13
+    },
+    {
+      "keyword": "롤 감정 표현",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 500.0
+      },
+      "trend_score": 0.07
+    },
+    {
+      "keyword": "롤 프레임 드랍",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 500.0
+      },
+      "trend_score": 0.07
+    },
+    {
+      "keyword": "배찌 발 로란트",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 500.0
+      },
+      "trend_score": 0.07
+    },
+    {
+      "keyword": "종합 부동산 세",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 450.0
+      },
+      "trend_score": 0.07
+    },
+    {
+      "keyword": "like",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 24643.0
+      },
+      "trend_score": 0.06
+    },
+    {
+      "keyword": "Grand Lithos",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 24643.0
+      },
+      "trend_score": 0.06
+    },
+    {
+      "keyword": "I like You",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 24643.0
+      },
+      "trend_score": 0.06
+    },
+    {
+      "keyword": "롤 멸망 전",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 400.0
+      },
+      "trend_score": 0.06
+    },
+    {
+      "keyword": "비트 코인 자동 매매",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 400.0
+      },
+      "trend_score": 0.06
+    },
+    {
+      "keyword": "금리 인상",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 400.0
+      },
+      "trend_score": 0.06
+    },
+    {
+      "keyword": "금리 인상 부동산",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 400.0
+      },
+      "trend_score": 0.06
+    },
+    {
+      "keyword": "패션 우울증",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 350.0
+      },
+      "trend_score": 0.05
+    },
+    {
+      "keyword": "모두 의 ai",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 300.0
+      },
+      "trend_score": 0.04
+    },
+    {
+      "keyword": "파수 ai",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 300.0
+      },
+      "trend_score": 0.04
+    },
+    {
+      "keyword": "스물셋 아이유",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 300.0
+      },
+      "trend_score": 0.04
+    },
+    {
+      "keyword": "머랭 롤",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 300.0
+      },
+      "trend_score": 0.04
+    },
+    {
+      "keyword": "chatgpt excel",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 250.0
+      },
+      "trend_score": 0.04
+    },
+    {
+      "keyword": "chatgpt ppt 만들기",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 180.0
+      },
+      "trend_score": 0.03
+    },
+    {
+      "keyword": "뉴 진스 도쿄돔",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 170.0
+      },
+      "trend_score": 0.03
+    },
+    {
+      "keyword": "발 로란트 프라임",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 160.0
+      },
+      "trend_score": 0.02
+    },
+    {
+      "keyword": "마인 크래프트 상황극",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 160.0
+      },
+      "trend_score": 0.02
+    },
+    {
+      "keyword": "ai 비서",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 150.0
+      },
+      "trend_score": 0.02
+    },
+    {
+      "keyword": "chatgpt space",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 140.0
+      },
+      "trend_score": 0.02
+    },
+    {
+      "keyword": "피클 ai",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 130.0
+      },
+      "trend_score": 0.02
+    },
+    {
+      "keyword": "주식 자살",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 130.0
+      },
+      "trend_score": 0.02
+    },
+    {
+      "keyword": "chatgpt vs claude vs gemini",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 110.0
+      },
+      "trend_score": 0.02
+    },
+    {
+      "keyword": "딥 러닝 이란",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 100.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "아이유 23",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 100.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "롤 케이크",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 100.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "롤 케이크 만들기",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 100.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "발 로란트 신 스킨",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 100.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "이재명 주식",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 100.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "ebs ai",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 90.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "ai 로봇",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 90.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "케이팝 데몬 헌터 스 해외 반응",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 90.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "이광수 부동산",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 90.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "ai cover",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 80.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "시바이 누",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 80.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "시바이 누 코인",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 80.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "이광수",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 80.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "아이유",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 70.62130177514793
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "chatgpt tutorial",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 70.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "케이팝 데몬 헌터 스 2",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 70.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "iam 발 로란트",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 70.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "대구 부동산 전망",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 70.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "독립 운동",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 70.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "뉴 진스 수납",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 60.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "김치 만두 속 황금 레시피",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 60.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "gta6 부동산",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 60.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "부동산 투자",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 60.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "레시피",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 51.11834319526627
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "bl ai drama",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "ai 커버",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "딥 러닝 강의",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "바이브 코딩 게임",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "아이유 표절",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "아이유 킬링 보이스",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "아이유 홀씨",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "봄동 비빔밥 레시피",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "꼬막 무침 황금 레시피",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "이재명 부동산",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "부동산 하락",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "강남 부동산",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "이혼 브이 로그",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "혜안 패션",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 50.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "브이로그",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 47.04733727810651
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "맛집",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 44.65680473372781
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "주식",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 43.994082840236686
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "뉴진스",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 40.73372781065089
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "케이팝",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 40.36094674556213
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "ai drama",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 40.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "ai 드라마",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 40.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "chatgpt ppt",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 40.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "윤가 놈 다이어트",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 40.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "포항 부동산",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 40.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "5.18 민주화 운동",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 40.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "패션 오브 크라이스트",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 40.0
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "운동",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 38.9585798816568
+      },
+      "trend_score": 0.01
+    },
+    {
+      "keyword": "다이어트",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 33.50887573964497
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "발로란트",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 19.988165680473372
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "마인크래프트",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 16.106508875739646
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "부동산",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 13.437869822485206
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "비트코인",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 11.609467455621301
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "패션",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 6.242603550295858
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "코딩",
+      "sources": [
+        "pytrends_sector"
+      ],
+      "raw": {
+        "pytrends_sector": 2.0177514792899407
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "SMILE",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 13835.0
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "Chan",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 13835.0
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "Chan (찬)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 13835.0
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "SMILE (feat. SHIRT)",
+      "sources": [
+        "youtube_trending"
+      ],
+      "raw": {
+        "youtube_trending": 13835.0
+      },
+      "trend_score": 0.0
+    },
+    {
+      "keyword": "딥러닝",
+      "sources": [
+        "pytrends_sector",
+        "naver_datalab"
+      ],
+      "raw": {
+        "pytrends_sector": 0.005917159763313609,
+        "naver_datalab": 0.13573600000000002
+      },
+      "trend_score": 0.0
+    }
+  ]
+}
